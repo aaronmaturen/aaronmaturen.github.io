@@ -106,7 +106,7 @@ ISC License - See package.json for details
 ## 🤝 Connect
 
 - [GitHub](https://github.com/aaronmaturen)
-- [LinkedIn](https://www.linkedin.com/in/aaronmaturen/)
+- [LinkedIn](https://www.linkedin.com/in/aaron-maturen-82883522/)
 
 ---
 
