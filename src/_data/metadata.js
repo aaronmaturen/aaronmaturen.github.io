@@ -5,6 +5,6 @@ module.exports = {
   description: "Thoughts, ideas, and explorations",
   author: {
     name: "Aaron T. Maturen",
-    email: "aaronmaturen@gmail.com",
+    email: "jobs@aaronmaturen.com",
   },
 };
